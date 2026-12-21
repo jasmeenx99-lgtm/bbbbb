@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Punjab Groundwater Crisis — Water Level &amp; Conservation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">💧</span>
+        <span>Punjab Water Watch</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#districts">Districts</a>
+        <a href="#trends">Trends</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#simulator">Impact Simulator</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">India Water Crisis • Punjab</span>
+          <h1>The Shrinking Aquifers of Punjab</h1>
+          <p class="lead">
+            Known as the "Granary of India," Punjab is facing a severe groundwater depletion crisis.
+            Decades of intensive paddy cultivation and unregulated tube-well extraction have pushed
+            over <strong>75% of its blocks</strong> into the <em>Over-Exploited</em> category.
+          </p>
+          <div class="hero-actions">
+            <a href="#districts" class="btn btn-primary">Explore District Data</a>
+            <a href="#solutions" class="btn btn-outline">See Solutions</a>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="Key statistics">
+          <div class="stat-card">
+            <span class="stat-value">76%</span>
+            <span class="stat-label">Blocks Over-Exploited</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">0.5–1.0 m</span>
+            <span class="stat-label">Annual Water Table Drop</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">14.5 Lakh+</span>
+            <span class="stat-label">Agricultural Tube Wells</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">~3,000 L</span>
+            <span class="stat-label">Water per kg of Rice</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Is Punjab Running Dry?</h2>
+          <p>A combination of agricultural policy, cropping patterns, and climate stress has created an unsustainable water deficit.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🌾</div>
+            <h3>Water-Intensive Paddy</h3>
+            <p>
+              Non-native summer paddy (rice) requires flooded fields during peak May–June heat,
+              driving massive groundwater pumping before the monsoon arrives.
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">⚡</div>
+            <h3>Free Electricity &amp; Tube Wells</h3>
+            <p>
+              Subsidized/free agricultural power encourages continuous pumping with little incentive
+              for water-saving irrigation or metering.
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">📉</div>
+            <h3>Declining Canal Irrigation</h3>
+            <p>
+              Aging canal networks and siltation have reduced surface water availability, forcing
+              farmers to rely on deeper submersible pumps.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive District Explorer -->
+    <section id="districts" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>District-Level Groundwater Status</h2>
+          <p>Filter by severity or search for a district to inspect water table depth and annual decline.</p>
+        </div>
+
+        <div class="controls-bar">
+          <input
+            type="search"
+            id="districtSearch"
+            placeholder="Search district (e.g. Sangrur, Ludhiana)..."
+            aria-label="Search district"
+          />
+          <div class="filter-buttons" role="group" aria-label="Filter by status">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="Over-Exploited">Over-Exploited</button>
+            <button type="button" class="filter-btn" data-filter="Critical">Critical</button>
+            <button type="button" class="filter-btn" data-filter="Semi-Critical">Semi-Critical</button>
+          </div>
+        </div>
+
+        <div id="districtGrid" class="district-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Water Table Depth Chart -->
+    <section id="trends" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Average Water Table Depth (Meters Below Ground)</h2>
+          <p>Comparison of key Punjab districts showing how deep aquifers have fallen.</p>
+        </div>
+
+        <div class="chart-card">
+          <div id="depthChart" class="bar-chart" aria-label="Water table depth bar chart"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Pathways to Recovery</h2>
+          <p>Proven agricultural and policy interventions that can halt groundwater depletion.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🌱</div>
+            <h3>Direct Seeded Rice (DSR)</h3>
+            <p>
+              Eliminates nursery transplantation and standing water, saving <strong>15–20%</strong>
+              irrigation water while reducing labor costs.
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🌽</div>
+            <h3>Crop Diversification</h3>
+            <p>
+              Shifting part of the paddy area to maize, pulses, cotton, and oilseeds with assured
+              MSP can cut water demand by up to <strong>40–60%</strong>.
+            </p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🌧️</div>
+            <h3>Rainwater Harvesting &amp; Recharge</h3>
+            <p>
+              Reviving village ponds (<em>chhappars</em>), check dams, and rooftop recharge wells
+              helps replenish shallow aquifers during monsoon.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Water Conservation Simulator -->
+    <section id="simulator" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Farm Water-Saving Simulator</h2>
+          <p>Estimate how much groundwater can be saved by adopting sustainable practices.</p>
+        </div>
+
+        <div class="simulator-box">
+          <div class="sim-controls">
+            <label for="acresInput">
+              Farm Area (Acres): <strong id="acresValue">10</strong>
+            </label>
+            <input type="range" id="acresInput" min="1" max="100" value="10" />
+
+            <label for="practiceSelect">Select Practice:</label>
+            <select id="practiceSelect">
+              <option value="dsr">Direct Seeded Rice (DSR) — ~18% water saved</option>
+              <option value="drip">Drip / Micro-Irrigation — ~35% water saved</option>
+              <option value="diversify">Crop Diversification (Maize/Pulses) — ~55% water saved</option>
+            </select>
+          </div>
+
+          <div class="sim-results">
+            <div class="sim-metric">
+              <span class="sim-label">Estimated Water Saved / Season</span>
+              <span class="sim-value" id="waterSavedOutput">0</span>
+              <span class="sim-unit">Million Liters</span>
+            </div>
+            <div class="sim-metric">
+              <span class="sim-label">Equivalent Households Supplied (1 Year)</span>
+              <span class="sim-value" id="householdsOutput">0</span>
+              <span class="sim-unit">Families</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Punjab Water Watch — Educational overview of groundwater depletion in Punjab, India.</p>
+      <p class="footer-note">Data figures are representative estimates for awareness &amp; educational use.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
